@@ -109,50 +109,50 @@ libellen: Odonata nsr=252815530 nub=789
 hooiwagens: Opiliones nsr=252813470 nub=907
 zweefvliegen: Syrphidae nsr=252818776 nub=6920
 vogels: 651 in NSR, 614 recorded in NL
-atlas vaatplanten: 6316 codes
-  100/965
-  200/965
-  300/965
-  400/965
-  500/965
-  600/965
-  700/965
-  800/965
-  900/965
-planten: 5107 in NSR, 4467 recorded in NL
+atlas vaatplanten: 6312 codes
+  100/962
+  200/962
+  300/962
+  400/962
+  500/962
+  600/962
+  700/962
+  800/962
+  900/962
+planten: 5107 in NSR, 4469 recorded in NL
 atlas reptielen: 38 codes
 reptielen: 27 in NSR, 24 recorded in NL
 atlas amfibieen: 37 codes
 amfibieen: 27 in NSR, 24 recorded in NL
 atlas zoogdieren: 127 codes
 zoogdieren: 126 in NSR, 121 recorded in NL
-bijen: 408 in NSR, 377 recorded in NL
-  100/617
-  200/617
-  300/617
-  400/617
-  500/617
-  600/617
-kevers: 4630 in NSR, 4237 recorded in NL
-mieren: 209 in NSR, 121 recorded in NL
-spinnen: 704 in NSR, 633 recorded in NL
-  100/1283
-  200/1283
-  300/1283
-  400/1283
-  500/1283
-  600/1283
-  700/1283
-  800/1283
-  900/1283
-  1000/1283
-  1100/1283
-  1200/1283
-paddenstoelen: 3858 in NSR, 3233 recorded in NL
-wantsen: 1164 in NSR, 1109 recorded in NL
-sprinkhanen: 72 in NSR, 64 recorded in NL
-dagvlinders: 118 in NSR, 100 recorded in NL
-nachtvlinders: 888 in NSR, 840 recorded in NL
+bijen: 408 in NSR, 375 recorded in NL
+  100/654
+  200/654
+  300/654
+  400/654
+  500/654
+  600/654
+kevers: 4630 in NSR, 4195 recorded in NL
+mieren: 209 in NSR, 122 recorded in NL
+spinnen: 704 in NSR, 632 recorded in NL
+  100/1277
+  200/1277
+  300/1277
+  400/1277
+  500/1277
+  600/1277
+  700/1277
+  800/1277
+  900/1277
+  1000/1277
+  1100/1277
+  1200/1277
+paddenstoelen: 3858 in NSR, 3240 recorded in NL
+wantsen: 1164 in NSR, 1108 recorded in NL
+sprinkhanen: 72 in NSR, 63 recorded in NL
+dagvlinders: 118 in NSR, 99 recorded in NL
+nachtvlinders: 888 in NSR, 841 recorded in NL
 slakken: 394 in NSR, 368 recorded in NL
 libellen: 72 in NSR, 70 recorded in NL
 hooiwagens: 37 in NSR, 31 recorded in NL
@@ -197,4 +197,4 @@ grid: 2912 cells
   2700/2912
   2800/2912
   2900/2912
-done: 16770 species, 2294 grid cells
+done: 16733 species, 2288 grid cells
