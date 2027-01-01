@@ -108,18 +108,50 @@ slakken: Gastropoda nsr=252811616 nub=225
 libellen: Odonata nsr=252815530 nub=789
 hooiwagens: Opiliones nsr=252813470 nub=907
 zweefvliegen: Syrphidae nsr=252818776 nub=6920
-vogels: 651 in NSR, 614 recorded in NL
-atlas vaatplanten: 6312 codes
-  100/962
-  200/962
-  300/962
-  400/962
-  500/962
-  600/962
-  700/962
-  800/962
-  900/962
-planten: 5107 in NSR, 4469 recorded in NL
+vogels: 651 in NSR, 607 recorded in NL
+atlas vaatplanten: 6317 codes
+  100/4168
+  200/4168
+  300/4168
+  400/4168
+  500/4168
+  600/4168
+  700/4168
+  800/4168
+  900/4168
+  1000/4168
+  1100/4168
+  1200/4168
+  1300/4168
+  1400/4168
+  1500/4168
+  1600/4168
+  1700/4168
+  1800/4168
+  1900/4168
+  2000/4168
+  2100/4168
+  2200/4168
+  2300/4168
+  2400/4168
+  2500/4168
+  2600/4168
+  2700/4168
+  2800/4168
+  2900/4168
+  3000/4168
+  3100/4168
+  3200/4168
+  3300/4168
+  3400/4168
+  3500/4168
+  3600/4168
+  3700/4168
+  3800/4168
+  3900/4168
+  4000/4168
+  4100/4168
+planten: 5107 in NSR, 964 recorded in NL
 atlas reptielen: 38 codes
 reptielen: 27 in NSR, 24 recorded in NL
 atlas amfibieen: 37 codes
@@ -127,46 +159,95 @@ amfibieen: 27 in NSR, 24 recorded in NL
 atlas zoogdieren: 127 codes
 zoogdieren: 126 in NSR, 121 recorded in NL
 bijen: 408 in NSR, 375 recorded in NL
-  100/654
-  200/654
-  300/654
-  400/654
-  500/654
-  600/654
-kevers: 4630 in NSR, 4195 recorded in NL
+  100/3700
+  200/3700
+  300/3700
+  400/3700
+  500/3700
+  600/3700
+  700/3700
+  800/3700
+  900/3700
+  1000/3700
+  1100/3700
+  1200/3700
+  1300/3700
+  1400/3700
+  1500/3700
+  1600/3700
+  1700/3700
+  1800/3700
+  1900/3700
+  2000/3700
+  2100/3700
+  2200/3700
+  2300/3700
+  2400/3700
+  2500/3700
+  2600/3700
+  2700/3700
+  2800/3700
+  2900/3700
+  3000/3700
+  3100/3700
+  3200/3700
+  3300/3700
+  3400/3700
+  3500/3700
+  3600/3700
+  3700/3700
+kevers: 4630 in NSR, 983 recorded in NL
 mieren: 209 in NSR, 122 recorded in NL
 spinnen: 704 in NSR, 632 recorded in NL
-  100/1277
-  200/1277
-  300/1277
-  400/1277
-  500/1277
-  600/1277
-  700/1277
-  800/1277
-  900/1277
-  1000/1277
-  1100/1277
-  1200/1277
-paddenstoelen: 3858 in NSR, 3240 recorded in NL
-wantsen: 1164 in NSR, 1108 recorded in NL
+  100/3086
+  200/3086
+  300/3086
+  400/3086
+  500/3086
+  600/3086
+  700/3086
+  800/3086
+  900/3086
+  1000/3086
+  1100/3086
+  1200/3086
+  1300/3086
+  1400/3086
+  1500/3086
+  1600/3086
+  1700/3086
+  1800/3086
+  1900/3086
+  2000/3086
+  2100/3086
+  2200/3086
+  2300/3086
+  2400/3086
+  2500/3086
+  2600/3086
+  2700/3086
+  2800/3086
+  2900/3086
+  3000/3086
+paddenstoelen: 3858 in NSR, 958 recorded in NL
+  100/218
+  200/218
+wantsen: 1164 in NSR, 968 recorded in NL
 sprinkhanen: 72 in NSR, 63 recorded in NL
-dagvlinders: 118 in NSR, 99 recorded in NL
+dagvlinders: 118 in NSR, 100 recorded in NL
 nachtvlinders: 888 in NSR, 841 recorded in NL
-slakken: 394 in NSR, 368 recorded in NL
+slakken: 394 in NSR, 360 recorded in NL
 libellen: 72 in NSR, 70 recorded in NL
 hooiwagens: 37 in NSR, 31 recorded in NL
 zweefvliegen: 364 in NSR, 337 recorded in NL
-  100/916
-  200/916
-  300/916
-  400/916
-  500/916
-  600/916
-  700/916
-  800/916
-  900/916
-Dutch names for 579 orders/families
+  100/772
+  200/772
+  300/772
+  400/772
+  500/772
+  600/772
+  700/772
+Dutch names for 510 orders/families
 grid: 2912 cells
   100/2912
   200/2912
@@ -197,4 +278,4 @@ grid: 2912 cells
   2700/2912
   2800/2912
   2900/2912
-done: 16733 species, 2288 grid cells
+done: 7580 species, 2294 grid cells
